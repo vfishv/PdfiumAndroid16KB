@@ -10,7 +10,7 @@ buildscript {
     }
 
     dependencies {
-        classpath 'com.android.tools.build:gradle:8.9.2'
+        classpath 'com.android.tools.build:gradle:8.13.0'
         classpath 'com.jfrog.bintray.gradle:gradle-bintray-plugin:1.8.1'
 //        classpath 'com.github.dcendents:android-maven-gradle-plugin:2.1'
     }
@@ -44,7 +44,7 @@ ext {
 
 android {
     namespace 'com.shockwave.pdfium'
-    compileSdkVersion 35
+    compileSdkVersion 36
 
     defaultConfig {
         minSdkVersion 26
